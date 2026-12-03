@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doomsday Car Sticker | Custom Vinyl Decals & Installation Trainer</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Rajdhani & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Rajdhani:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome for crisp automotive & UI icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Rajdhani', 'sans-serif'],
+          },
+          colors: {
+            slateDark: '#0B0F17',
+            slateCard: '#131A26',
+            cyanVolt: '#00E5FF',
+            orangeFlare: '#FF6D00',
+            amberGlow: '#FFA000',
+          },
+          boxShadow: {
+            'cyan-glow': '0 0 25px rgba(0, 229, 255, 0.25)',
+            'orange-glow': '0 0 25px rgba(255, 109, 0, 0.3)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom High-Energy Background & Metallic Texture */
+    body {
+      background-color: #0B0F17;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(0, 229, 255, 0.09) 0%, transparent 40%),
+        radial-gradient(circle at 85% 30%, rgba(255, 109, 0, 0.11) 0%, transparent 45%),
+        linear-gradient(180deg, #0B0F17 0%, #0F1522 100%);
+      color: #F1F5F9;
+      overflow-x: hidden;
+    }
+
+    /* Subtle Brushed Metal Grid Pattern */
+    .tech-grid {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
+
+    /* Animated Lightning Pulse */
+    @keyframes pulseCharge {
+      0%, 100% { filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.5)); }
+      50% { filter: drop-shadow(0 0 18px rgba(255, 109, 0, 0.75)); }
+    }
+    .logo-charge {
+      animation: pulseCharge 4s infinite ease-in-out;
+    }
+
+    /* Die-cut Vinyl Sticker Border Effect */
+    .sticker-diecut {
+      filter: drop-shadow(0 0 2px #ffffff) drop-shadow(0 6px 14px rgba(0, 0, 0, 0.65));
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+    .sticker-diecut:hover {
+      transform: scale(1.06) rotate(-2deg);
+    }
+
+    /* Page View Transition */
+    .page-section {
+      display: none;
+      animation: fadeSlideIn 0.35s ease-out forwards;
+    }
+    .page-section.active {
+      display: block;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col tech-grid selection:bg-orangeFlare selection:text-white">
+
+  <!-- ==================== TOP NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-50 bg-slateDark/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Brand Horizontal Logo (Custom Vector Match to Your Design) -->
+        <a href="#home" onclick="navigateTo('home')" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 flex-shrink-0 logo-charge">
+            <!-- Shield + Gear + Lightning + Sports Car SVG -->
+            <svg viewBox="0 0 120 120" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Outer Shield -->
+              <path d="M60 8L104 28V62C104 89 85 106 60 114C35 106 16 89 16 62V28L60 8Z" fill="#0D1B2A" stroke="#00E5FF" stroke-width="4"/>
+              <path d="M60 15L97 32V61C97 84 81 99 60 106C39 99 23 84 23 61V32L60 15Z" fill="#13293D" stroke="#00B4D8" stroke-width="1.5"/>
+              <!-- Gear Ring Silhouette -->
+              <circle cx="60" cy="60" r="26" stroke="#00E5FF" stroke-width="5" stroke-dasharray="9 6" opacity="0.55"/>
+              <!-- Lightning Bolt -->
+              <path d="M68 12L44 58H62L46 108L82 54H62L68 12Z" fill="url(#boltGrad)" stroke="#0B0F17" stroke-width="2"/>
+              <!-- Sleek Orange Sports Car Silhouette -->
+              <path d="M24 66L36 53H72L92 61L98 68V75H88C88 70 84 67 79 67C74 67 70 70 70 75H46C46 70 42 67 37 67C32 67 28 70 28 75H22V69L24 66Z" fill="url(#carGrad)" stroke="#0B0F17" stroke-width="2"/>
+              <!-- Car Window -->
+              <path d="M40 55H69L78 61H35L40 55Z" fill="#0B0F17"/>
+              <!-- Wheels -->
+              <circle cx="37" cy="75" r="6" fill="#0B0F17" stroke="#FF6D00" stroke-width="2.5"/>
+              <circle cx="79" cy="75" r="6" fill="#0B0F17" stroke="#FF6D00" stroke-width="2.5"/>
+              <defs>
+                <linearGradient id="boltGrad" x1="44" y1="12" x2="82" y2="108" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFD600"/>
+                  <stop offset="0.55" stop-color="#FF6D00"/>
+                  <stop offset="1" stop-color="#DD2C00"/>
+                </linearGradient>
+                <linearGradient id="carGrad" x1="22" y1="53" x2="98" y2="75" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#FFB300"/>
+                  <stop offset="1" stop-color="#FF5722"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-2xl sm:text-3xl tracking-wider text-white leading-none group-hover:text-cyanVolt transition-colors">
+              DOOMSDAY
+            </span>
+            <span class="font-display font-bold text-xs sm:text-sm tracking-[0.28em] text-orangeFlare uppercase mt-0.5">
+              CAR STICKER
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Multi-Page Navigation Links -->
+        <nav class="hidden md:flex items-center gap-2">
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-btn px-4 py-2 rounded-xl font-display font-bold text-base tracking-wide uppercase transition-all">
+            Home
+          </button>
+          <button onclick="navigateTo('catalog')" data-nav="catalog" class="nav-btn px-4 py-2 rounded-xl font-display font-bold text-base tracking-wide uppercase transition-all">
+            Sticker Catalog
+          </button>
+          <button onclick="navigateTo('trainer')" data-nav="trainer" class="nav-btn px-4 py-2 rounded-xl font-display font-bold text-base tracking-wide uppercase transition-all flex items-center gap-1.5">
+            <i class="fa-solid fa-graduation-cap text-cyanVolt text-xs"></i> Vinyl Trainer
+          </button>
+          <button onclick="navigateTo('custom')" data-nav="custom" class="nav-btn px-4 py-2 rounded-xl font-display font-bold text-base tracking-wide uppercase transition-all">
+            Custom Order
+          </button>
+        </nav>
+
+        <!-- Cart / Quote Counter & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <button onclick="navigateTo('custom')" class="relative px-3.5 py-2 rounded-xl bg-slateCard border border-slate-700 hover:border-cyanVolt text-sm font-semibold flex items-center gap-2 transition-all">
+            <i class="fa-solid fa-bolt text-orangeFlare"></i>
+            <span class="hidden sm:inline">Build Pack</span>
+            <span id="packCountBadge" class="bg-cyanVolt text-slateDark font-extrabold text-xs px-2 py-0.5 rounded-full">0</span>
+          </button>
+
+          <button id="mobileMenuBtn" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-slateCard border border-slate-700 text-slate-200 hover:text-cyanVolt">
+            <i class="fa-solid fa-bars text-lg"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden md:hidden bg-slateCard border-b border-slate-800 px-4 pt-2 pb-4 space-y-1.5">
+      <button onclick="navigateTo('home'); toggleMobileMenu()" data-nav="home" class="nav-btn w-full text-left px-4 py-3 rounded-xl font-display font-bold uppercase tracking-wider">Home</button>
+      <button onclick="navigateTo('catalog'); toggleMobileMenu()" data-nav="catalog" class="nav-btn w-full text-left px-4 py-3 rounded-xl font-display font-bold uppercase tracking-wider">Sticker Catalog</button>
+      <button onclick="navigateTo('trainer'); toggleMobileMenu()" data-nav="trainer" class="nav-btn w-full text-left px-4 py-3 rounded-xl font-display font-bold uppercase tracking-wider">Vinyl Application Trainer</button>
+      <button onclick="navigateTo('custom'); toggleMobileMenu()" data-nav="custom" class="nav-btn w-full text-left px-4 py-3 rounded-xl font-display font-bold uppercase tracking-wider">Custom Order & Quote</button>
+    </div>
+  </header>
+
+  <!-- ==================== GLOBAL TOAST NOTIFICATION ==================== -->
+  <div id="toastBox" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-slateCard border border-cyanVolt/60 shadow-cyan-glow text-white px-5 py-3.5 rounded-2xl flex items-center gap-3">
+      <i class="fa-solid fa-circle-check text-cyanVolt text-lg"></i>
+      <span id="toastMessage" class="text-sm font-medium">Sticker added to your custom pack!</span>
+    </div>
+  </div>
+
+  <!-- ==================== MAIN MULTI-PAGE CONTENT ==================== -->
+  <main class="flex-grow">
+
+    <!-- ========================================================= -->
+    <!-- PAGE 1: HOME (HERO SHOWCASE + FEATURED STICKERS)          -->
+    <!-- ========================================================= -->
+    <section id="page-home" class="page-section active">
+      <!-- Full-Charge Hero Banner -->
+      <div class="relative overflow-hidden border-b border-slate-800/80">
+        <!-- Decorative Electric Glow Rings -->
+        <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[780px] h-[420px] rounded-full bg-gradient-to-r from-cyanVolt/15 via-blue-600/10 to-orangeFlare/15 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            
+            <!-- Left Text Column -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slateCard border border-cyanVolt/40 text-cyanVolt text-xs font-bold tracking-widest uppercase">
+                <span class="w-2 h-2 rounded-full bg-cyanVolt animate-ping"></span>
+                100% Full-Charge Weatherproof Vinyl
+              </div>
+
+              <h1 class="font-display font-extrabold text-4xl sm:text-6xl lg:text-7xl tracking-tight text-white leading-[1.05]">
+                UNLEASH YOUR RIDE WITH <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyanVolt via-white to-orangeFlare">DOOMSDAY</span> DECALS
+              </h1>
+
+              <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                High-voltage automotive vinyl stickers built for street tuners, anime fans, and superhero enthusiasts. Learn pro bubble-free installation in our interactive <strong class="text-cyanVolt">Vinyl Trainer</strong> or build your custom decal pack.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                <button onclick="navigateTo('catalog')" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-orangeFlare to-amberGlow hover:from-orange-500 hover:to-amber-500 text-slateDark font-display font-extrabold text-lg uppercase tracking-wider shadow-orange-glow transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+                  Explore Stickers <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <button onclick="navigateTo('trainer')" class="px-7 py-3.5 rounded-xl bg-slateCard hover:bg-slate-800 border border-cyanVolt/50 text-cyanVolt font-display font-bold text-lg uppercase tracking-wider shadow-cyan-glow transition-all flex items-center gap-2">
+                  <i class="fa-solid fa-play-circle"></i> Launch Vinyl Trainer
+                </button>
+              </div>
+
+              <!-- Spec Badges -->
+              <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-800/80 max-w-lg mx-auto lg:mx-0">
+                <div>
+                  <div class="font-display font-extrabold text-2xl text-white">7+ YRS</div>
+                  <div class="text-xs text-slate-400 uppercase tracking-wider">UV Outdoor Life</div>
+                </div>
+                <div>
+                  <div class="font-display font-extrabold text-2xl text-cyanVolt">AIR-FREE</div>
+                  <div class="text-xs text-slate-400 uppercase tracking-wider">Micro-Channel Vinyl</div>
+                </div>
+                <div>
+                  <div class="font-display font-extrabold text-2xl text-orangeFlare">DIE-CUT</div>
+                  <div class="text-xs text-slate-400 uppercase tracking-wider">Laser Precision</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Showcase Card (Horizontal Logo + Signature Stickers Preview) -->
+            <div class="lg:col-span-5">
+              <div class="relative rounded-3xl bg-slateCard/90 border border-slate-700/80 p-6 sm:p-8 shadow-2xl overflow-hidden">
+                <!-- HUD 100% Charge Rings matching your banner -->
+                <div class="flex items-center justify-between text-xs font-display font-bold tracking-widest text-cyanVolt mb-6">
+                  <span class="px-2.5 py-1 rounded-lg bg-cyanVolt/10 border border-cyanVolt/30">CORE CHARGE: 100%</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-orangeFlare/10 border border-orangeFlare/30 text-orangeFlare">SERIES 04</span>
+                </div>
+
+                <!-- Central Brand Lockup Display -->
+                <div class="flex flex-col items-center text-center py-6 px-4 rounded-2xl bg-slateDark/90 border border-slate-800 relative">
+                  <div class="w-28 h-28 mb-3 logo-charge">
+                    <svg viewBox="0 0 120 120" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M60 8L104 28V62C104 89 85 106 60 114C35 106 16 89 16 62V28L60 8Z" fill="#0D1B2A" stroke="#00E5FF" stroke-width="4"/>
+                      <circle cx="60" cy="60" r="26" stroke="#00E5FF" stroke-width="5" stroke-dasharray="9 6" opacity="0.55"/>
+                      <path d="M68 12L44 58H62L46 108L82 54H62L68 12Z" fill="#FF6D00" stroke="#0B0F17" stroke-width="2"/>
+                      <path d="M24 66L36 53H72L92 61L98 68V75H88C88 70 84 67 79 67C74 67 70 70 70 75H46C46 70 42 67 37 67C32 67 28 70 28 75H22V69L24 66Z" fill="#FFB300" stroke="#0B0F17" stroke-width="2"/>
+                      <circle cx="37" cy="75" r="6" fill="#0B0F17" stroke="#FF6D00" stroke-width="2.5"/>
+                      <circle cx="79" cy="75" r="6" fill="#0B0F17" stroke="#FF6D00" stroke-width="2.5"/>
+                    </svg>
+                  </div>
+                  <h2 class="font-display font-extrabold text-3xl sm:text-4xl tracking-wider text-white">DOOMSDAY</h2>
+                  <p class="font-display font-bold text-sm tracking-[0.32em] text-cyanVolt uppercase">CAR STICKER</p>
+                </div>
+
+                <!-- Signature Die-Cut Stickers Row (Naruto Round + Avenger 'A' Emblem) -->
+                <div class="mt-6">
+                  <p class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3 text-center">Signature Editions Included in Catalog</p>
+                  <div class="grid grid-cols-2 gap-4">
+                    <!-- Black Round Naruto-Style Shinobi Sticker -->
+                    <div onclick="navigateTo('catalog')" class="cursor-pointer group bg-slateDark/70 hover:bg-slateDark border border-slate-800 hover:border-orangeFlare rounded-2xl p-4 flex flex-col items-center text-center transition-all">
+                      <div class="w-20 h-20 rounded-full bg-black border-2 border-orangeFlare flex items-center justify-center sticker-diecut mb-2 relative overflow-hidden">
+                        <svg viewBox="0 0 100 100" class="w-16 h-16">
+                          <circle cx="50" cy="50" r="46" fill="#09090b" stroke="#FF6D00" stroke-width="3"/>
+                          <!-- Spiky Hair & Headband Silhouette -->
+                          <path d="M22 44L18 26L33 32L42 16L50 30L58 16L67 32L82 26L78 44Z" fill="#FF6D00"/>
+                          <rect x="27" y="42" width="46" height="11" rx="2" fill="#1e293b" stroke="#FF6D00" stroke-width="1.5"/>
+                          <!-- Leaf Spiral Symbol -->
+                          <path d="M48 47.5C48 45.5 52 45.5 52 48C52 50 47 50 47 47" stroke="#FF6D00" stroke-width="1.5" fill="none"/>
+                          <!-- Chakra Swirl -->
+                          <path d="M32 76C42 86 64 84 68 70C70 62 60 58 52 63" stroke="#FF3D00" stroke-width="4" stroke-linecap="round" fill="none"/>
+                        </svg>
+                      </div>
+                      <span class="font-display font-bold text-sm text-white group-hover:text-orangeFlare">Shinobi Chakra Round</span>
+                      <span class="text-[11px] text-slate-400">Gloss Black Die-Cut</span>
+                    </div>
+
+                    <!-- Avenger 'A' Die-Cut Sticker -->
+                    <div onclick="navigateTo('catalog')" class="cursor-pointer group bg-slateDark/70 hover:bg-slateDark border border-slate-800 hover:border-cyanVolt rounded-2xl p-4 flex flex-col items-center text-center transition-all">
+                      <div class="w-20 h-20 flex items-center justify-center sticker-diecut mb-2">
+                        <svg viewBox="0 0 100 100" class="w-16 h-16">
+                          <circle cx="50" cy="52" r="34" stroke="#FF3D00" stroke-width="7" fill="#0B0F17"/>
+                          <path d="M54 12L24 86H38L45 68H66L66 78L80 62L66 46V56H50L64 20V86H76V12H54Z" fill="#FF6D00" stroke="#ffffff" stroke-width="2"/>
+                        </svg>
+                      </div>
+                      <span class="font-display font-bold text-sm text-white group-hover:text-cyanVolt">Heroic 'A' Emblem</span>
+                      <span class="text-[11px] text-slate-400">Metallic Red/Orange</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Choose Doomsday Strip -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-2xl bg-slateCard border border-slate-800 hover:border-cyanVolt/50 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-cyanVolt/10 text-cyanVolt flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-2">Pressure-Wash & Sun Proof</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">Laminated with automotive-grade clear coat protection so colors stay electric under harsh UV rays and car washes.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slateCard border border-slate-800 hover:border-orangeFlare/50 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-orangeFlare/10 text-orangeFlare flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-2">Built-In Vinyl Trainer</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">First time applying a windshield banner or quarter-window sticker? Follow our step-by-step interactive installer guide.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-slateCard border border-slate-800 hover:border-cyanVolt/50 transition-all">
+            <div class="w-12 h-12 rounded-xl bg-cyanVolt/10 text-cyanVolt flex items-center justify-center text-xl mb-4">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="font-display font-bold text-xl text-white mb-2">Zero-Residue Removal</h3>
+            <p class="text-sm text-slate-400 leading-relaxed">Engineered acrylic adhesive bonds firmly to glass, metal, and clear coat while peeling cleanly when you upgrade your style.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PAGE 2: STICKER CATALOG (FILTERABLE SHOWCASE)             -->
+    <!-- ========================================================= -->
+    <section id="page-catalog" class="page-section py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold tracking-widest uppercase text-orangeFlare">Official Collection</span>
+            <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-1">STICKER CATALOG</h2>
+            <p class="text-slate-400 mt-2 max-w-xl">Select decals to add to your custom bundle pack. All decals include pre-applied transfer tape.</p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap gap-2" id="catalogFilters">
+            <button onclick="filterCatalog('all')" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-sm font-bold bg-cyanVolt text-slateDark transition-all">All Decals</button>
+            <button onclick="filterCatalog('anime')" data-filter="anime" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-slateCard text-slate-300 border border-slate-700 hover:border-orangeFlare transition-all">Anime & Shinobi</button>
+            <button onclick="filterCatalog('hero')" data-filter="hero" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-slateCard text-slate-300 border border-slate-700 hover:border-cyanVolt transition-all">Superheroes</button>
+            <button onclick="filterCatalog('racing')" data-filter="racing" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-slateCard text-slate-300 border border-slate-700 hover:border-cyanVolt transition-all">Doomsday Racing</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Sticker Grid -->
+        <div id="stickerGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PAGE 3: APPLICATION TRAINER (INTERACTIVE INSTALL GUIDE)   -->
+    <!-- ========================================================= -->
+    <section id="page-trainer" class="page-section py-12">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyanVolt/10 border border-cyanVolt/30 text-cyanVolt text-xs font-bold uppercase tracking-widest mb-3">
+            <i class="fa-solid fa-graduation-cap"></i> Doomsday Academy
+          </span>
+          <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white">VINYL APPLICATION TRAINER</h2>
+          <p class="text-slate-400 mt-3 text-base sm:text-lg">
+            Master the Dry-Hinge and Wet-Float methods so every sticker goes on razor-straight with zero trapped air bubbles.
+          </p>
+        </div>
+
+        <!-- Method Selector Tabs -->
+        <div class="flex justify-center gap-4 mb-10">
+          <button onclick="setTrainerMode('dry')" id="btnDryMode" class="px-6 py-3 rounded-xl font-display font-bold text-base uppercase tracking-wider bg-cyanVolt text-slateDark shadow-cyan-glow transition-all">
+            1. Dry Hinge Method (Small/Medium)
+          </button>
+          <button onclick="setTrainerMode('wet')" id="btnWetMode" class="px-6 py-3 rounded-xl font-display font-bold text-base uppercase tracking-wider bg-slateCard text-slate-300 border border-slate-700 hover:border-orangeFlare transition-all">
+            2. Wet Float Method (Large Banners)
+          </button>
+        </div>
+
+        <!-- Interactive Step-by-Step Trainer Console -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          
+          <!-- Left: Interactive Steps List -->
+          <div class="lg:col-span-7 space-y-4" id="trainerStepsContainer">
+            <!-- Populated dynamically by JS -->
+          </div>
+
+          <!-- Right: Live Readiness Checklist & Pro Tip Simulator -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="p-6 rounded-2xl bg-slateCard border border-slate-800 shadow-xl">
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="font-display font-bold text-xl text-white flex items-center gap-2">
+                  <i class="fa-solid fa-clipboard-check text-orangeFlare"></i> Pre-Install Readiness
+                </h3>
+                <span id="readinessScore" class="text-xs font-bold px-2.5 py-1 rounded-lg bg-slateDark text-cyanVolt border border-cyanVolt/30">0% Ready</span>
+              </div>
+              <p class="text-xs text-slate-400 mb-4">Check off each prep step before peeling your vinyl backing:</p>
+
+              <div class="space-y-3" id="prepChecklist">
+                <label class="flex items-center gap-3 p-3 rounded-xl bg-slateDark/70 border border-slate-800 cursor-pointer hover:border-slate-700">
+                  <input type="checkbox" onchange="updateReadiness()" class="prep-check w-4 h-4 accent-cyanVolt rounded">
+                  <span class="text-sm text-slate-200">Surface temperature is between 15°C – 32°C (60°F – 90°F)</span>
+                </label>
+                <label class="flex items-center gap-3 p-3 rounded-xl bg-slateDark/70 border border-slate-800 cursor-pointer hover:border-slate-700">
+                  <input type="checkbox" onchange="updateReadiness()" class="prep-check w-4 h-4 accent-cyanVolt rounded">
+                  <span class="text-sm text-slate-200">Cleaned glass/paint with 70% Isopropyl Alcohol (no wax)</span>
+                </label>
+                <label class="flex items-center gap-3 p-3 rounded-xl bg-slateDark/70 border border-slate-800 cursor-pointer hover:border-slate-700">
+                  <input type="checkbox" onchange="updateReadiness()" class="prep-check w-4 h-4 accent-cyanVolt rounded">
+                  <span class="text-sm text-slate-200">Felt-edge squeegee & masking tape ready in hand</span>
+                </label>
+                <label class="flex items-center gap-3 p-3 rounded-xl bg-slateDark/70 border border-slate-800 cursor-pointer hover:border-slate-700">
+                  <input type="checkbox" onchange="updateReadiness()" class="prep-check w-4 h-4 accent-cyanVolt rounded">
+                  <span class="text-sm text-slate-200">Burnished transfer tape firmly over decal before peeling</span>
+                </label>
+              </div>
+
+              <!-- Readiness Status Banner -->
+              <div id="readinessAlert" class="mt-5 p-3.5 rounded-xl bg-slateDark border border-slate-800 text-xs text-slate-400 text-center">
+                Complete all 4 checks to unlock Pro Installation Clearance.
+              </div>
+            </div>
+
+            <!-- Interactive Trouble-Shooter -->
+            <div class="p-6 rounded-2xl bg-gradient-to-br from-slateCard to-slateDark border border-orangeFlare/30">
+              <h4 class="font-display font-bold text-lg text-orangeFlare mb-2">
+                <i class="fa-solid fa-triangle-exclamation mr-1"></i> Quick Troubleshooter
+              </h4>
+              <p class="text-xs text-slate-300 leading-relaxed mb-3">
+                <strong>Tiny air bubble trapped?</strong> Do not peel the sticker back up! Use a fine sewing pin to prick the edge of the bubble, then press outward with your thumb.
+              </p>
+              <p class="text-xs text-slate-300 leading-relaxed">
+                <strong>Letter lifting with transfer tape?</strong> Lay the tape back down, rub firmly with your squeegee at a 45° angle, and peel slowly parallel to the glass.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- PAGE 4: CUSTOM ORDER & QUOTE BUILDER                      -->
+    <!-- ========================================================= -->
+    <section id="page-custom" class="page-section py-12">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-10">
+          <span class="text-xs font-bold tracking-widest uppercase text-cyanVolt">Custom Print Lab</span>
+          <h2 class="font-display font-extrabold text-4xl sm:text-5xl text-white mt-1">BUILD YOUR STICKER PACK</h2>
+          <p class="text-slate-400 mt-2">Review your selected catalog decals or configure a custom die-cut car sticker order.</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Selected Pack List -->
+          <div class="lg:col-span-5 bg-slateCard border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                <h3 class="font-display font-bold text-xl text-white">Your Selected Pack</h3>
+                <button onclick="clearPack()" class="text-xs text-slate-400 hover:text-orangeFlare underline">Clear All</button>
+              </div>
+              <div id="selectedPackList" class="py-4 space-y-3 max-h-72 overflow-y-auto">
+                <!-- Populated dynamically -->
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800 space-y-2">
+              <div class="flex justify-between text-sm text-slate-400">
+                <span>Selected Decals</span>
+                <span id="summaryCount" class="font-bold text-white">0 items</span>
+              </div>
+              <div class="flex justify-between text-lg font-display font-extrabold text-cyanVolt">
+                <span>Estimated Pack Total</span>
+                <span id="summaryTotal">₹0</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Custom Order Form -->
+          <div class="lg:col-span-7 bg-slateCard border border-slate-800 rounded-2xl p-6 sm:p-8">
+            <h3 class="font-display font-bold text-2xl text-white mb-5">Custom Decal & Checkout Details</h3>
+            <form id="customOrderForm" onsubmit="submitOrder(event)" class="space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Your Name *</label>
+                  <input type="text" required placeholder="e.g. Arjun Kumar" class="w-full px-4 py-3 rounded-xl bg-slateDark border border-slate-700 focus:border-cyanVolt focus:outline-none text-sm text-white">
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Phone / WhatsApp *</label>
+                  <input type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-3 rounded-xl bg-slateDark border border-slate-700 focus:border-cyanVolt focus:outline-none text-sm text-white">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Vinyl Finish</label>
+                  <select class="w-full px-4 py-3 rounded-xl bg-slateDark border border-slate-700 focus:border-cyanVolt focus:outline-none text-sm text-white">
+                    <option>High-Gloss Metallic (Default)</option>
+                    <option>Stealth Matte Black</option>
+                    <option>Holographic Prism Chrome</option>
+                    <option>Reflective Night-Glow</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Placement Size</label>
+                  <select class="w-full px-4 py-3 rounded-xl bg-slateDark border border-slate-700 focus:border-cyanVolt focus:outline-none text-sm text-white">
+                    <option>Quarter Glass (5 x 5 in)</option>
+                    <option>Rear Windshield (10 x 10 in)</option>
+                    <option>Hood / Door Panel (18 x 18 in)</option>
+                    <option>Full Windshield Banner (48 x 6 in)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-400 mb-1.5">Custom Design Notes (Car Model, Anime/Hero Theme)</label>
+                <textarea rows="3" placeholder="Tell us your car model or custom text/character idea..." class="w-full px-4 py-3 rounded-xl bg-slateDark border border-slate-700 focus:border-cyanVolt focus:outline-none text-sm text-white"></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-cyanVolt to-blue-500 hover:from-cyan-300 hover:to-blue-400 text-slateDark font-display font-extrabold text-lg uppercase tracking-wider shadow-cyan-glow transition-all">
+                <i class="fa-solid fa-paper-plane mr-2"></i> Request Instant Order & Proof
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-slateDark border-t border-slate-800/80 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <span class="w-3 h-3 rounded-full bg-orangeFlare"></span>
+        <span class="font-display font-extrabold text-lg tracking-wider text-white">DOOMSDAY CAR STICKER</span>
+      </div>
+      <p class="text-xs text-slate-400 text-center">
+        © 2026 Doomsday Car Sticker Studio. High-Voltage Automotive Vinyls & Application Academy.
+      </p>
+      <div class="flex items-center gap-4 text-slate-400">
+        <button onclick="navigateTo('catalog')" class="hover:text-cyanVolt text-xs uppercase font-bold">Catalog</button>
+        <button onclick="navigateTo('trainer')" class="hover:text-cyanVolt text-xs uppercase font-bold">Trainer</button>
+        <button onclick="navigateTo('custom')" class="hover:text-orangeFlare text-xs uppercase font-bold">Order</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // 1. Sticker Catalog Data (Static Client-Side Store - No Database Required)
+    const STICKERS = [
+      {
+        id: 'naruto-round',
+        name: 'Shinobi Chakra Black Round',
+        category: 'anime',
+        tag: 'Best Seller',
+        price: 299,
+        size: '5" x 5" Die-Cut',
+        desc: 'Matte black circular vinyl with fiery orange shinobi silhouette and gloss white peel border.',
+        svg: `<svg viewBox="0 0 100 100" class="w-24 h-24 sticker-diecut">
+                <circle cx="50" cy="50" r="46" fill="#09090b" stroke="#FF6D00" stroke-width="3.5"/>
+                <path d="M22 44L18 26L33 32L42 16L50 30L58 16L67 32L82 26L78 44Z" fill="#FF6D00"/>
+                <rect x="27" y="42" width="46" height="11" rx="2" fill="#1e293b" stroke="#FF6D00" stroke-width="1.5"/>
+                <path d="M48 47.5C48 45.5 52 45.5 52 48C52 50 47 50 47 47" stroke="#FF6D00" stroke-width="1.5" fill="none"/>
+                <path d="M32 76C42 86 64 84 68 70C70 62 60 58 52 63" stroke="#FF3D00" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+              </svg>`
+      },
+      {
+        id: 'avenger-a',
+        name: 'Heroic "A" Electric Emblem',
+        category: 'hero',
+        tag: 'Fan Favorite',
+        price: 349,
+        size: '6" x 6" Die-Cut',
+        desc: 'Bold metallic crimson-orange "A" insignia with silver die-cut outline and electric accents.',
+        svg: `<svg viewBox="0 0 100 100" class="w-24 h-24 sticker-diecut">
+                <circle cx="50" cy="52" r="34" stroke="#FF3D00" stroke-width="7" fill="#0B0F17"/>
+                <path d="M54 12L24 86H38L45 68H66L66 78L80 62L66 46V56H50L64 20V86H76V12H54Z" fill="#FF6D00" stroke="#ffffff" stroke-width="2"/>
+              </svg>`
+      },
+      {
+        id: 'doomsday-shield',
+        name: 'Doomsday Volt Shield Crest',
+        category: 'racing',
+        tag: 'Official Brand',
+        price: 399,
+        size: '7" x 5.5" Die-Cut',
+        desc: 'Signature Doomsday armored shield with high-voltage lightning bolt and turbo coupe.',
+        svg: `<svg viewBox="0 0 120 120" class="w-24 h-24 sticker-diecut">
+                <path d="M60 8L104 28V62C104 89 85 106 60 114C35 106 16 89 16 62V28L60 8Z" fill="#0D1B2A" stroke="#00E5FF" stroke-width="4"/>
+                <path d="M68 12L44 58H62L46 108L82 54H62L68 12Z" fill="#FF6D00" stroke="#0B0F17" stroke-width="2"/>
+                <path d="M24 66L36 53H72L92 61L98 68V75H22V69L24 66Z" fill="#FFB300"/>
+              </svg>`
+      },
+      {
+        id: 'rasengan-spiral',
+        name: 'Cyan Chakra Sphere Decal',
+        category: 'anime',
+        tag: 'Reflective',
+        price: 279,
+        size: '5" x 5" Round',
+        desc: 'Electric cyan swirling energy orb decal that glows brightly when hit by headlights.',
+        svg: `<svg viewBox="0 0 100 100" class="w-24 h-24 sticker-diecut">
+                <circle cx="50" cy="50" r="42" fill="#081226" stroke="#00E5FF" stroke-width="3"/>
+                <circle cx="50" cy="50" r="28" stroke="#00E5FF" stroke-width="3" stroke-dasharray="14 6" fill="none"/>
+                <circle cx="50" cy="50" r="16" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="8 5" fill="#00E5FF" fill-opacity="0.25"/>
+              </svg>`
+      },
+      {
+        id: 'arc-reactor',
+        name: 'Mark-85 Core Reactor Sticker',
+        category: 'hero',
+        tag: 'Glow Vinyl',
+        price: 329,
+        size: '5.5" x 5.5" Die-Cut',
+        desc: 'Precision geometric core reactor emblem with cyan-blue illuminated ring styling.',
+        svg: `<svg viewBox="0 0 100 100" class="w-24 h-24 sticker-diecut">
+                <polygon points="50,10 88,30 82,76 50,92 18,76 12,30" fill="#0F172A" stroke="#00E5FF" stroke-width="3.5"/>
+                <circle cx="50" cy="52" r="22" stroke="#00E5FF" stroke-width="4" fill="#0B0F17"/>
+                <circle cx="50" cy="52" r="10" fill="#E0F7FA"/>
+              </svg>`
+      },
+      {
+        id: 'full-charge-hud',
+        name: '100% Full-Charge Volt Gauge',
+        category: 'racing',
+        tag: 'EV & Tuner',
+        price: 249,
+        size: '6" x 3.5" Die-Cut',
+        desc: 'Futuristic HUD battery charge indicator for rear quarter windows and fuel doors.',
+        svg: `<svg viewBox="0 0 100 100" class="w-24 h-24 sticker-diecut">
+                <circle cx="50" cy="50" r="40" fill="#0B0F17" stroke="#00E5FF" stroke-width="4" stroke-dasharray="22 5"/>
+                <circle cx="50" cy="50" r="30" stroke="#FF6D00" stroke-width="2.5" fill="none"/>
+                <text x="50" y="55" text-anchor="middle" fill="#00E5FF" font-family="Rajdhani, sans-serif" font-weight="800" font-size="22">100%</text>
+              </svg>`
+      }
+    ];
+
+    // 2. Trainer Guide Data
+    const TRAINER_STEPS = {
+      dry: [
+        {
+          step: '01',
+          title: 'Decontaminate & Degrease Surface',
+          detail: 'Wash the glass or body panel with soap and water, then wipe with 70% isopropyl alcohol using a lint-free microfiber cloth. Never apply over ceramic wax.'
+        },
+        {
+          step: '02',
+          title: 'Align & Create a Masking Tape Hinge',
+          detail: 'Position the sticker where you want it. Place a vertical strip of painter’s tape right down the center of the decal to lock its alignment in place.'
+        },
+        {
+          step: '03',
+          title: 'Peel Backing & Squeegee Outward',
+          detail: 'Fold back the left half, cut away the paper backing, and sweep firmly from the center tape outward using a felt-edge squeegee at a 45° angle. Repeat on the right half.'
+        },
+        {
+          step: '04',
+          title: 'Slow 180° Transfer Tape Removal',
+          detail: 'Wait 3 minutes for the adhesive to bite. Peel the clear transfer film slowly back against itself (flat 180° angle) so the vinyl stays locked on the car.'
+        }
+      ],
+      wet: [
+        {
+          step: '01',
+          title: 'Mix Slip Application Solution',
+          detail: 'Fill a spray bottle with 500ml clean water and add just 2 drops of baby shampoo. Shake gently—too much soap will delay adhesive bonding.'
+        },
+        {
+          step: '02',
+          title: 'Mist Surface & Adhesive Side',
+          detail: 'Peel the paper backing off your large banner completely. Lightly mist both the car windshield and the sticky side of the decal so you can slide it into exact position.'
+        },
+        {
+          step: '03',
+          title: 'Lock Center & Evacuate Water',
+          detail: 'Once centered, hold the banner steady and squeegee from the middle outward using overlapping strokes to push every drop of slip solution out.'
+        },
+        {
+          step: '04',
+          title: 'Dwell 20 Minutes Before Peeling Film',
+          detail: 'Let the sun or warm air dry the edges for 20 minutes before slowly removing the top transfer layer. Avoid car washes for 48 hours.'
+        }
+      ]
+    };
+
+    // State
+    let selectedPack = [];
+    let currentFilter = 'all';
+    let currentTrainerMode = 'dry';
+
+    // 3. Multi-Page View Router
+    function navigateTo(pageId) {
+      // Hide all pages
+      document.querySelectorAll('.page-section').forEach(sec => sec.classList.remove('active'));
+      // Show target page
+      const target = document.getElementById(`page-${pageId}`);
+      if (target) {
+        target.classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      // Update active nav styling
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        if (btn.dataset.nav === pageId) {
+          btn.classList.add('bg-cyanVolt/15', 'text-cyanVolt', 'border', 'border-cyanVolt/40');
+          btn.classList.remove('text-slate-300');
+        } else {
+          btn.classList.remove('bg-cyanVolt/15', 'text-cyanVolt', 'border', 'border-cyanVolt/40');
+          btn.classList.add('text-slate-300');
+        }
+      });
+
+      if (pageId === 'custom') renderSelectedPack();
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    // 4. Render Catalog Grid
+    function renderCatalog() {
+      const grid = document.getElementById('stickerGrid');
+      const filtered = currentFilter === 'all'
+        ? STICKERS
+        : STICKERS.filter(s => s.category === currentFilter);
+
+      grid.innerHTML = filtered.map(sticker => `
+        <div class="rounded-2xl bg-slateCard border border-slate-800 hover:border-cyanVolt/50 p-6 flex flex-col justify-between transition-all group">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-slateDark text-orangeFlare border border-orangeFlare/30">
+                ${sticker.tag}
+              </span>
+              <span class="text-xs text-slate-400 font-medium">${sticker.size}</span>
+            </div>
+
+            <div class="h-36 rounded-xl bg-slateDark/90 border border-slate-800/80 flex items-center justify-center mb-5">
+              ${sticker.svg}
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-white group-hover:text-cyanVolt transition-colors">${sticker.name}</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">${sticker.desc}</p>
+          </div>
+
+          <div class="pt-5 mt-5 border-t border-slate-800 flex items-center justify-between">
+            <div>
+              <span class="text-xs text-slate-400 block">Price</span>
+              <span class="font-display font-extrabold text-2xl text-white">₹${sticker.price}</span>
+            </div>
+            <button onclick="addToPack('${sticker.id}')" class="px-4 py-2.5 rounded-xl bg-cyanVolt hover:bg-cyan-300 text-slateDark font-display font-extrabold text-sm uppercase tracking-wider transition-all flex items-center gap-1.5">
+              <i class="fa-solid fa-plus"></i> Add to Pack
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function filterCatalog(category) {
+      currentFilter = category;
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'filter-btn active px-4 py-2 rounded-xl text-sm font-bold bg-cyanVolt text-slateDark transition-all';
+        } else {
+          btn.className = 'filter-btn px-4 py-2 rounded-xl text-sm font-bold bg-slateCard text-slate-300 border border-slate-700 hover:border-cyanVolt transition-all';
+        }
+      });
+      renderCatalog();
+    }
+
+    // 5. Custom Pack Cart Logic
+    function addToPack(stickerId) {
+      const item = STICKERS.find(s => s.id === stickerId);
+      if (!item) return;
+      selectedPack.push(item);
+      document.getElementById('packCountBadge').textContent = selectedPack.length;
+      showToast(`Added "${item.name}" to your sticker pack!`);
+    }
+
+    function removeFromPack(index) {
+      selectedPack.splice(index, 1);
+      document.getElementById('packCountBadge').textContent = selectedPack.length;
+      renderSelectedPack();
+    }
+
+    function clearPack() {
+      selectedPack = [];
+      document.getElementById('packCountBadge').textContent = 0;
+      renderSelectedPack();
+    }
+
+    function renderSelectedPack() {
+      const list = document.getElementById('selectedPackList');
+      const countEl = document.getElementById('summaryCount');
+      const totalEl = document.getElementById('summaryTotal');
+
+      if (selectedPack.length === 0) {
+        list.innerHTML = `
+          <div class="text-center py-8 text-slate-500 text-sm">
+            <i class="fa-solid fa-layer-group text-2xl mb-2 block text-slate-600"></i>
+            No catalog decals added yet.<br>
+            <button onclick="navigateTo('catalog')" class="text-cyanVolt underline mt-1 font-semibold">Browse Sticker Catalog</button>
+          </div>`;
+        countEl.textContent = '0 items';
+        totalEl.textContent = '₹0';
+        return;
+      }
+
+      let total = 0;
+      list.innerHTML = selectedPack.map((item, idx) => {
+        total += item.price;
+        return `
+          <div class="flex items-center justify-between p-3 rounded-xl bg-slateDark border border-slate-800">
+            <div>
+              <div class="text-sm font-bold text-white">${item.name}</div>
+              <div class="text-xs text-slate-400">${item.size} • ₹${item.price}</div>
+            </div>
+            <button onclick="removeFromPack(${idx})" class="text-slate-400 hover:text-orangeFlare p-1.5" title="Remove">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          </div>
+        `;
+      }).join('');
+
+      countEl.textContent = `${selectedPack.length} item${selectedPack.length > 1 ? 's' : ''}`;
+      totalEl.textContent = `₹${total}`;
+    }
+
+    // 6. Interactive Vinyl Trainer Logic
+    function setTrainerMode(mode) {
+      currentTrainerMode = mode;
+      const dryBtn = document.getElementById('btnDryMode');
+      const wetBtn = document.getElementById('btnWetMode');
+
+      if (mode === 'dry') {
+        dryBtn.className = 'px-6 py-3 rounded-xl font-display font-bold text-base uppercase tracking-wider bg-cyanVolt text-slateDark shadow-cyan-glow transition-all';
+        wetBtn.className = 'px-6 py-3 rounded-xl font-display font-bold text-base uppercase tracking-wider bg-slateCard text-slate-300 border border-slate-700 hover:border-orangeFlare transition-all';
+      } else {
+        wetBtn.className = 'px-6 py-3 rounded-xl font-display font-bold text-base uppercase tracking-wider bg-orangeFlare text-slateDark shadow-orange-glow transition-all';
+        dryBtn.className = 'px-6 py-3 rounded-xl font-display font-bold text-base uppercase tracking-wider bg-slateCard text-slate-300 border border-slate-700 hover:border-cyanVolt transition-all';
+      }
+      renderTrainerSteps();
+    }
+
+    function renderTrainerSteps() {
+      const container = document.getElementById('trainerStepsContainer');
+      const steps = TRAINER_STEPS[currentTrainerMode];
+
+      container.innerHTML = steps.map(s => `
+        <div class="p-6 rounded-2xl bg-slateCard border border-slate-800 hover:border-cyanVolt/40 transition-all flex gap-4">
+          <div class="w-12 h-12 rounded-xl bg-slateDark border border-cyanVolt/40 text-cyanVolt font-display font-extrabold text-xl flex items-center justify-center flex-shrink-0">
+            ${s.step}
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-xl text-white">${s.title}</h3>
+            <p class="text-sm text-slate-300 mt-1.5 leading-relaxed">${s.detail}</p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updateReadiness() {
+      const checks = document.querySelectorAll('.prep-check');
+      const checkedCount = Array.from(checks).filter(c => c.checked).length;
+      const pct = Math.round((checkedCount / checks.length) * 100);
+
+      document.getElementById('readinessScore').textContent = `${pct}% Ready`;
+      const alertBox = document.getElementById('readinessAlert');
+
+      if (pct === 100) {
+        alertBox.className = 'mt-5 p-3.5 rounded-xl bg-cyanVolt/15 border border-cyanVolt text-xs text-cyanVolt font-bold text-center';
+        alertBox.innerHTML = '<i class="fa-solid fa-bolt mr-1"></i> 100% FULL CHARGE! Surface cleared for bubble-free vinyl installation.';
+      } else {
+        alertBox.className = 'mt-5 p-3.5 rounded-xl bg-slateDark border border-slate-800 text-xs text-slate-400 text-center';
+        alertBox.textContent = `Complete remaining ${checks.length - checkedCount} prep step(s) for Pro Installation Clearance.`;
+      }
+    }
+
+    // 7. Custom Order Submission (Client-side confirmation without database)
+    function submitOrder(e) {
+      e.preventDefault();
+      showToast('Order & Digital Proof Request Received! Our Doomsday print team will message you shortly.');
+      e.target.reset();
+    }
+
+    function showToast(msg) {
+      const box = document.getElementById('toastBox');
+      document.getElementById('toastMessage').textContent = msg;
+      box.classList.remove('translate-y-24', 'opacity-0');
+      setTimeout(() => {
+        box.classList.add('translate-y-24', 'opacity-0');
+      }, 3400);
+    }
+
+    // Initialize Views on Load
+    window.addEventListener('DOMContentLoaded', () => {
+      navigateTo('home');
+      renderCatalog();
+      renderTrainerSteps();
+    });
+  </script>
+</body>
+</html>
